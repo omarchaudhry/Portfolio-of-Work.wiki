@@ -40,7 +40,6 @@ Law enforcement agencies required mobile solutions for accessing in-car video sy
 - Enhanced usability and accessibility, fueling **international growth** by addressing the needs of mobile-only agencies.
 - Streamlined evidence management workflows, saving valuable time for law enforcement officers.
 ![Axon Fleet Dashboard Mobile](https://github.com/user-attachments/assets/84ca224d-89e0-4bc4-b39d-8f61e2d22f79)
-![image](https://github.com/user-attachments/assets/fbbf58c1-4d58-40e9-915e-a84ddb6013fc)
 ![image](https://github.com/user-attachments/assets/7da418b9-2957-4aad-b31e-cd06fcbdf2de)
 
 
