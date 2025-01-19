@@ -42,8 +42,6 @@ Law enforcement agencies required mobile solutions for accessing in-car video sy
 ![Axon Fleet Dashboard Mobile](https://github.com/user-attachments/assets/84ca224d-89e0-4bc4-b39d-8f61e2d22f79)
 ![image](https://github.com/user-attachments/assets/7da418b9-2957-4aad-b31e-cd06fcbdf2de)
 
-
-
 ---
 
 ### **CommandCentral Aware Suite: Enhancing Public Safety Operations**
@@ -66,9 +64,9 @@ Public safety & Enterprise agencies needed tailored solutions for diverse operat
 - Reduced churn by **15%** and improved response times by **20%**.  
 - Opened new verticals, driving **20% user growth** in the first year.
 
-![image](https://github.com/user-attachments/assets/12705b9a-b111-4679-82ce-174c8a71f228)
-![image](https://github.com/user-attachments/assets/108839b6-1cbe-4614-9f9b-2002007b40e2)
-![image](https://github.com/user-attachments/assets/3e4cde08-17fe-47fd-8e8e-7aeccf746080)
+![image](https://github.com/user-attachments/assets/78bbe744-239c-42dc-970f-b4be5cf00ef4)
+![image](https://github.com/user-attachments/assets/1a1c28ac-a5ff-4590-af24-0523ae82dc84)
+![image](https://github.com/user-attachments/assets/9e06ca82-0b66-4aeb-bd20-b96b78b87b0e)
 
 ---
 
